@@ -1,17 +1,29 @@
-# AFTERHOURS — fictional 18+ visual archive
+# AFTERHOURS — GitHub Pages image archive
 
-A static GitHub Pages image-directory demo. It is not a game store.
+This ZIP is deliberately **flat**: all HTML, CSS, JavaScript, and image files are in the same folder. There is no nested `assets` folder to accidentally leave behind.
 
-## Publish / update on GitHub Pages
-1. Extract this ZIP.
-2. In your repository, open **Add file → Upload files**.
-3. Upload the contents of the `oddindex_adult_portal` folder, including the `assets` folder.
-4. Commit changes. If GitHub reports files already exist, upload/replace the files at the same paths.
-5. Old files not included in this ZIP are not automatically deleted; remove those separately if you want them gone.
+## Upload correctly
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository's **root** (the page showing the repository's files).
+3. Choose **Add file → Upload files**.
+4. Select ALL files inside this extracted folder together: HTML, CSS, JS, and all six `.webp` images.
+5. Wait for every file to finish uploading, then click **Commit changes**.
 
-## Image behavior
-- All six images supplied in the conversation are included as gallery thumbnails.
-- Clicking any gallery card or the featured button opens `cat.html`, a full-viewport page showing the cat image.
-- The first two silhouette entries retain the label **100% Nude**.
+Do not upload only the HTML files. The `.webp` image files must be in the same repository folder as `index.html`.
 
-All listing titles, captions, ratings, and metadata are fictional. The 18+ gate is a visual demo, not identity or age verification.
+## Expected root layout
+- `index.html`
+- `detail.html`
+- `cat.html`
+- `style.css`
+- `script.js`
+- `cat-gesture.webp`
+- `shadow-01.webp`
+- `shadow-02.webp`
+- `portrait-03.webp`
+- `portrait-04.webp`
+- `portrait-05.webp`
+
+The gallery cards show their corresponding image. Clicking any card opens `cat.html`, which fills the browser with the cat image. The two silhouette listings retain the `100% Nude` label.
+
+All titles and descriptions are fictional. The age gate is a visual demo, not real age verification.
